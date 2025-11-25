@@ -1,0 +1,69 @@
+# ------------------------
+# Python cache / build files
+# ------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+.build/
+dist/
+
+# ------------------------
+# Virtual Environment
+# ------------------------
+venv/
+env/
+ENV/
+.venv/
+Scripts/
+
+
+
+# ------------------------
+# OS / Editor Files
+# ------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ------------------------
+# Logs
+# ------------------------
+*.log
+
+# ------------------------
+# Model files 
+
+# ------------------------
+*.pkl
+*.joblib
+
+# ------------------------
+# CSV datasets (PRIVATE)
+# ------------------------
+*.csv
+data/*.csv
+data/raw/*.csv
+data/datasets/*.csv
+
+# ------------------------
+# Sensitive config files
+# ------------------------
+config.yml
+*.env
+
+# ------------------------
+# VSCode / JetBrains
+# ------------------------
+.vscode/
+.idea/
+
+# ------------------------
+# Ignore compiled C/Verilog objects (if any)
+# ------------------------
+*.out
+*.o
+*.vcd
